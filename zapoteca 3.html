@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cultura Zapoteca</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),url("zapoteca 1.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+header h1{
+font-size:70px;
+text-shadow:3px 3px 10px black;
+}
+
+header p{
+font-size:25px;
+margin-top:20px;
+}
+
+nav{
+background:#111827;
+padding:18px;
+display:flex;
+justify-content:center;
+gap:35px;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:gold;
+}
+
+section{
+padding:70px 10%;
+}
+
+h2{
+font-size:42px;
+color:gold;
+margin-bottom:25px;
+}
+
+.contenedor{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:35px;
+align-items:center;
+}
+
+.contenedor img{
+width:100%;
+border-radius:15px;
+}
+
+.texto{
+font-size:20px;
+line-height:1.8;
+}
+
+.tarjetas{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+}
+
+.card h3{
+color:gold;
+margin-bottom:15px;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+footer{
+background:#020617;
+padding:40px;
+text-align:center;
+margin-top:50px;
+font-size:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div>
+
+<h1>CULTURA ZAPOTECA</h1>
+
+<p>Un legado milenario que sigue vivo en la historia de México</p>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#historia">Historia</a>
+
+<a href="#sociedad">Sociedad</a>
+
+<a href="#aportes">Aportes</a>
+
+<a href="#galeria">Galería</a>
+
+</nav>
+
+<section id="historia">
+
+<h2>Historia</h2>
+
+<div class="contenedor">
+
+<img src="zapoteca 2.jpg">
+
+<div class="texto">
+
+La cultura zapoteca surgió hace más de 2,500 años en el actual estado de Oaxaca. Su principal ciudad fue Monte Albán, considerada uno de los centros urbanos más importantes de Mesoamérica. Destacaron por su organización política, arquitectura, conocimientos astronómicos y su sistema de escritura.
+
+</div>
+
+</div>
+
+</section>
+
+<section id="sociedad">
+
+<h2>Sociedad y Costumbres</h2>
+
+<div class="tarjetas">
+
+<div class="card">
+
+<h3>Gobierno</h3>
+
+<p>La sociedad estaba organizada por gobernantes, sacerdotes, guerreros, comerciantes y campesinos.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Religión</h3>
+
+<p>Adoraban a dioses relacionados con la naturaleza, la lluvia, el maíz y la fertilidad.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Escritura</h3>
+
+<p>Desarrollaron uno de los primeros sistemas de escritura mediante glifos tallados en piedra.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="aportes">
+
+<h2>Principales aportes</h2>
+
+<div class="contenedor">
+
+<div class="texto">
+
+<ul>
+
+<li>Calendario propio.</li>
+
+<li>Importantes avances en astronomía.</li>
+
+<li>Arquitectura monumental.</li>
+
+<li>Sistema de escritura.</li>
+
+<li>Cerámica y joyería de gran calidad.</li>
+
+<li>Organización política avanzada.</li>
+
+</ul>
+
+</div>
+
+<img src="zapoteca 3.jpg">
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Galería</h2>
+
+<div class="galeria">
+
+<img src="zapoteca 1.jpg">
+
+<img src="zapoteca 2.jpg">
+
+<img src="zapoteca 3.jpg">
+
+<img src="zapoteca 4.jpg">
+
+<img src="zapoteca 5.png">
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Importancia</h2>
+
+<p class="texto">
+
+La cultura zapoteca representa uno de los pilares del desarrollo de Mesoamérica. Su legado permanece en las tradiciones, la arquitectura y la historia de México, siendo Monte Albán uno de los sitios arqueológicos más importantes del país.
+
+</p>
+
+</section>
+
+<footer>
+
+<p>"El legado zapoteca continúa inspirando a las nuevas generaciones y forma parte del patrimonio cultural de México."</p>
+
+<br>
+
+<strong>Creada por Natalia Galván Juárez</strong>
+
+</footer>
+
+</body>
+
+</html>
